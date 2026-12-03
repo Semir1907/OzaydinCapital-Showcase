@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-label="Asset allocation and concentration (synthetic data)">
+<title>Asset allocation and concentration (synthetic data)</title>
+<rect x="0.0" y="0.0" width="960.0" height="360.0" rx="14" fill="#0a0f15"/>
+<text x="24.0" y="36.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#e7edf3" text-anchor="start" font-weight="650">Allocation and concentration</text>
+<text x="24.0" y="58.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9aa7b4" text-anchor="start" font-weight="400">Weights state their denominator: share of NAV (incl. cash) or of invested assets</text>
+<rect x="16.0" y="74.0" width="452.0" height="270.0" rx="10" fill="#10171f" stroke="#213040"/>
+<text x="34.0" y="102.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e7edf3" text-anchor="start" font-weight="600">Asset class</text>
+<text x="34.0" y="120.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9aa7b4" text-anchor="start" font-weight="400">Share of NAV</text>
+<text x="34.0" y="149.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9aa7b4" text-anchor="start" font-weight="400">Equity</text>
+<rect x="154.0" y="138.0" width="232.0" height="14.0" rx="3" fill="#19242f"/>
+<rect x="154.0" y="138.0" width="232.0" height="14.0" rx="3" fill="#5ea8ff"/>
+<text x="450.0" y="149.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e7edf3" text-anchor="end" font-weight="400">55.3%</text>
+<text x="34.0" y="175.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9aa7b4" text-anchor="start" font-weight="400">Cash</text>
+<rect x="154.0" y="164.0" width="232.0" height="14.0" rx="3" fill="#19242f"/>
+<rect x="154.0" y="164.0" width="68.2" height="14.0" rx="3" fill="#46c25a"/>
+<text x="450.0" y="175.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e7edf3" text-anchor="end" font-weight="400">16.3%</text>
+<text x="34.0" y="201.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9aa7b4" text-anchor="start" font-weight="400">Fixed Income</text>
+<rect x="154.0" y="190.0" width="232.0" height="14.0" rx="3" fill="#19242f"/>
+<rect x="154.0" y="190.0" width="45.4" height="14.0" rx="3" fill="#dca63d"/>
+<text x="450.0" y="201.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e7edf3" text-anchor="end" font-weight="400">10.8%</text>
+<text x="34.0" y="227.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9aa7b4" text-anchor="start" font-weight="400">Commodity</text>
+<rect x="154.0" y="216.0" width="232.0" height="14.0" rx="3" fill="#19242f"/>
+<rect x="154.0" y="216.0" width="27.1" height="14.0" rx="3" fill="#b48cff"/>
+<text x="450.0" y="227.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e7edf3" text-anchor="end" font-weight="400">6.5%</text>
+<text x="34.0" y="253.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9aa7b4" text-anchor="start" font-weight="400">Money Market</text>
+<rect x="154.0" y="242.0" width="232.0" height="14.0" rx="3" fill="#19242f"/>
+<rect x="154.0" y="242.0" width="25.1" height="14.0" rx="3" fill="#4fd1c5"/>
+<text x="450.0" y="253.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e7edf3" text-anchor="end" font-weight="400">6.0%</text>
+<text x="34.0" y="279.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9aa7b4" text-anchor="start" font-weight="400">Digital Asset</text>
+<rect x="154.0" y="268.0" width="232.0" height="14.0" rx="3" fill="#19242f"/>
+<rect x="154.0" y="268.0" width="21.9" height="14.0" rx="3" fill="#ff8078"/>
+<text x="450.0" y="279.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e7edf3" text-anchor="end" font-weight="400">5.2%</text>
+<rect x="484.0" y="74.0" width="460.0" height="270.0" rx="10" fill="#10171f" stroke="#213040"/>
+<text x="502.0" y="102.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e7edf3" text-anchor="start" font-weight="600">Currency and region</text>
+<text x="502.0" y="122.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9aa7b4" text-anchor="start" font-weight="400">Currency · share of NAV</text>
+<rect x="502.0" y="132.0" width="228.7" height="26.0" rx="3" fill="#5ea8ff"/>
+<text x="510.0" y="149.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#0a0f15" text-anchor="start" font-weight="650">USD 54%</text>
+<rect x="732.7" y="132.0" width="166.0" height="26.0" rx="3" fill="#46c25a"/>
+<text x="740.7" y="149.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#0a0f15" text-anchor="start" font-weight="650">EUR 40%</text>
+<rect x="900.6" y="132.0" width="23.4" height="26.0" rx="3" fill="#dca63d"/>
+<text x="502.0" y="188.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9aa7b4" text-anchor="start" font-weight="400">Region · share of invested assets</text>
+<rect x="502.0" y="198.0" width="201.7" height="26.0" rx="3" fill="#b48cff"/>
+<text x="510.0" y="215.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#0a0f15" text-anchor="start" font-weight="650">Global 48%</text>
+<rect x="705.7" y="198.0" width="175.6" height="26.0" rx="3" fill="#4fd1c5"/>
+<text x="713.7" y="215.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#0a0f15" text-anchor="start" font-weight="650">Europe 42%</text>
+<rect x="883.2" y="198.0" width="28.3" height="26.0" rx="3" fill="#ff8078"/>
+<rect x="913.5" y="198.0" width="10.5" height="26.0" rx="3" fill="#8b98a5"/>
+<line x1="502.0" y1="240.0" x2="926.0" y2="240.0" stroke="#19242f" stroke-width="1"/>
+<text x="502.0" y="262.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9aa7b4" text-anchor="start" font-weight="400">Concentration · invested assets, cash excluded</text>
+<text x="502.0" y="288.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6b7886" text-anchor="start" font-weight="400">HHI</text>
+<text x="502.0" y="312.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#e7edf3" text-anchor="start" font-weight="650">0.233</text>
+<text x="610.0" y="288.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6b7886" text-anchor="start" font-weight="400">Effective holdings</text>
+<text x="610.0" y="312.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#e7edf3" text-anchor="start" font-weight="650">4.3</text>
+<text x="718.0" y="288.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6b7886" text-anchor="start" font-weight="400">Largest</text>
+<text x="718.0" y="312.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#e7edf3" text-anchor="start" font-weight="650">34.1%</text>
+<text x="826.0" y="288.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6b7886" text-anchor="start" font-weight="400">Top 5</text>
+<text x="826.0" y="312.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#e7edf3" text-anchor="start" font-weight="650">90.8%</text>
+</svg>

@@ -1,0 +1,8 @@
+instrument_id,name,asset_class,currency,region,calendar
+SYN-GEQ,Synthetic Global Equity ETF,Equity,USD,Global,business
+SYN-EUEQ,Synthetic Europe Equity ETF,Equity,EUR,Europe,business
+SYN-TECH,Synthetic Technology Holding,Equity,USD,North America,business
+SYN-GBND,Synthetic EUR Government Bond ETF,Fixed Income,EUR,Europe,business
+SYN-GOLD,Synthetic Gold ETC,Commodity,USD,Global,business
+SYN-TRMM,Synthetic TRY Money Market Fund,Money Market,TRY,Turkiye,business
+SYN-DIGI,Synthetic Digital Asset,Digital Asset,USD,Global,24x7

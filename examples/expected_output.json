@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "base_currency": "EUR",
+    "inception": "2025-01-02",
+    "valuation_date": "2025-12-31",
+    "calendar_days": 363,
+    "complete_valuation_days": 364,
+    "total_valuation_days": 364,
+    "benchmark": "60% SYN-GLOBAL-EQ-EUR / 40% SYN-EUR-AGG-BOND, daily rebalanced",
+    "data": "synthetic",
+    "transactions": 30
+  },
+  "summary": {
+    "nav_end": 147976.53256451,
+    "net_external_inflow": 129000.0,
+    "economic_pnl": 18976.53256451,
+    "twr": 0.14478509,
+    "mwr_annualized": 0.15472486,
+    "modified_dietz": 0.15333633,
+    "benchmark_twr": 0.14217429,
+    "active_return": 0.0026108,
+    "risk_free_total": 0.02471931
+  },
+  "risk": {
+    "volatility": 0.12545328,
+    "benchmark_volatility": 0.0831302,
+    "max_drawdown": -0.08551527,
+    "max_drawdown_peak": "2025-07-26",
+    "max_drawdown_trough": "2025-08-30",
+    "max_drawdown_recovered": "2025-11-12",
+    "current_drawdown": -0.03211594,
+    "benchmark_max_drawdown": -0.04079783,
+    "sharpe": 0.9507496,
+    "benchmark_sharpe": 1.35423489,
+    "sortino": 1.42668205,
+    "downside_deviation_annualized": 0.08360313,
+    "beta": 1.14132356,
+    "alpha_annualized": -0.01268956,
+    "correlation": 0.75628518,
+    "tracking_error": 0.08291336,
+    "information_ratio": 0.08070183,
+    "var_95_1d": 0.0102047,
+    "es_95_1d": 0.01414978,
+    "var_99_1d": 0.01805921,
+    "es_99_1d": 0.0187787
+  },
+  "pnl_attribution": {
+    "unrealized": 15118.36807965,
+    "realized": 3011.63028251,
+    "income": 1277.78998813,
+    "account_fees": -25.0,
+    "cash_fx_and_rounding": -406.25578578,
+    "economic_pnl": 18976.53256451
+  },
+  "accounts": {
+    "ACC-1": {
+      "name": "Multi-asset brokerage account",
+      "nav_end": 136807.02042248,
+      "net_external_inflow": 114000.0,
+      "twr": 0.20185235,
+      "mwr": 0.21103974
+    },
+    "ACC-2": {
+      "name": "Digital asset account",
+      "nav_end": 11169.51214203,
+      "net_external_inflow": 15000.0,
+      "twr": -0.26636092,
+      "mwr": -0.26327872
+    }
+  },
+  "holdings": [
+    {
+      "account": "ACC-1",
+      "instrument": "SYN-EUEQ",
+      "name": "Synthetic Europe Equity ETF",
+      "asset_class": "Equity",
+      "currency": "EUR",
+      "quantity": "611",
+      "price": 58.7455,
+      "market_value_base": 35893.5005,
+      "cost_local": 29992.6812,
+      "unrealized_local": 5900.8193,
+      "unrealized_base": 5900.8193,
+      "price_effect_base": 5900.8193,
+      "fx_effect_base": 0.0,
+      "income_base": 702.65,
+      "weight_nav": 0.24256211
+    },
+    {
+      "account": "ACC-1",
+      "instrument": "SYN-GBND",
+      "name": "Synthetic EUR Government Bond ETF",
+      "asset_class": "Fixed Income",
+      "currency": "EUR",
+      "quantity": "136",
+      "price": 117.6629,
+      "market_value_base": 16002.1544,
+      "cost_local": 14961.0,
+      "unrealized_local": 1041.1544,
+      "unrealized_base": 1041.1544,
+      "price_effect_base": 1041.1544,
+      "fx_effect_base": 0.0,
+      "income_base": 0.0,
+      "weight_nav": 0.10813981
+    },
+    {
+      "account": "ACC-1",
+      "instrument": "SYN-GEQ",
+      "name": "Synthetic Global Equity ETF",
+      "asset_class": "Equity",
+      "currency": "USD",
+      "quantity": "353",
+      "price": 126.6244,
+      "market_value_base": 42250.54346336,
+      "cost_local": 34939.646,
+      "unrealized_local": 9758.7672,
+      "unrealized_base": 8198.05730159,
+      "price_effect_base": 9224.33679888,
+      "fx_effect_base": -1026.27949729,
+      "income_base": 575.13998813,
+      "weight_nav": 0.28552192
+    },
+    {
+      "account": "ACC-1",
+      "instrument": "SYN-GOLD",
+      "name": "Synthetic Gold ETC",
+      "asset_class": "Commodity",
+      "currency": "USD",
+      "quantity": "45",
+      "price": 224.6251,
+      "market_value_base": 9554.56657627,
+      "cost_local": 9001.0,
+      "unrealized_local": 1107.1295,
+      "unrealized_base": 899.75888396,
+      "price_effect_base": 1046.49851551,
+      "fx_effect_base": -146.73963154,
+      "income_base": 0.0,
+      "weight_nav": 0.06456812
+    },
+    {
+      "account": "ACC-1",
+      "instrument": "SYN-TECH",
+      "name": "Synthetic Technology Holding",
+      "asset_class": "Equity",
+      "currency": "USD",
+      "quantity": "14",
+      "price": 276.1915,
+      "market_value_base": 3654.92557685,
+      "cost_local": 2533.40124211,
+      "unrealized_local": 1333.27975789,
+      "unrealized_base": 1121.61553391,
+      "price_effect_base": 1260.26385115,
+      "fx_effect_base": -138.64831724,
+      "income_base": 0.0,
+      "weight_nav": 0.02469936
+    },
+    {
+      "account": "ACC-1",
+      "instrument": "SYN-TRMM",
+      "name": "Synthetic TRY Money Market Fund",
+      "asset_class": "Money Market",
+      "currency": "TRY",
+      "quantity": "294528",
+      "price": 1.4984,
+      "market_value_base": 8849.9807894,
+      "cost_local": 294528.0,
+      "unrealized_local": 146792.7552,
+      "unrealized_base": 849.9807894,
+      "price_effect_base": 2943.69355675,
+      "fx_effect_base": -2093.71276735,
+      "income_base": 0.0,
+      "weight_nav": 0.05980665
+    },
+    {
+      "account": "ACC-2",
+      "instrument": "SYN-DIGI",
+      "name": "Synthetic Digital Asset",
+      "asset_class": "Digital Asset",
+      "currency": "USD",
+      "quantity": "0.2813",
+      "price": 29015.53,
+      "market_value_base": 7715.07999909,
+      "cost_local": 11161.2387,
+      "unrealized_local": -2999.170111,
+      "unrealized_base": -2893.01812922,
+      "price_effect_base": -2834.92316745,
+      "fx_effect_base": -58.09496177,
+      "income_base": 0.0,
+      "weight_nav": 0.05213719
+    }
+  ],
+  "realized": [
+    {
+      "account": "ACC-2",
+      "instrument": "SYN-DIGI",
+      "date": "2025-08-12",
+      "quantity": "0.0937",
+      "realized_local": -921.609722,
+      "realized_base": -759.39173942,
+      "price_effect_base": -927.44520724,
+      "fx_effect_base": 168.05346782
+    },
+    {
+      "account": "ACC-1",
+      "instrument": "SYN-TECH",
+      "date": "2025-09-15",
+      "quantity": "55",
+      "realized_local": 3840.71134211,
+      "realized_base": 3771.02202194,
+      "price_effect_base": 3724.50673206,
+      "fx_effect_base": 46.51528987
+    }
+  ],
+  "allocation": {
+    "asset_class": {
+      "Equity": 0.55278339,
+      "Cash": 0.16256484,
+      "Fixed Income": 0.10813981,
+      "Commodity": 0.06456812,
+      "Money Market": 0.05980665,
+      "Digital Asset": 0.05213719
+    },
+    "currency": {
+      "USD": 0.544052,
+      "EUR": 0.39614135,
+      "TRY": 0.05980665
+    },
+    "region": {
+      "Global": 0.4803085,
+      "Europe": 0.41878099,
+      "Turkiye": 0.07141646,
+      "North America": 0.02949406
+    },
+    "account": {
+      "ACC-1": 0.92451835,
+      "ACC-2": 0.07548165
+    }
+  },
+  "concentration": {
+    "hhi": 0.2326082,
+    "effective_holdings": 4.29907452,
+    "largest_weight": 0.34094809,
+    "top5_weight": 0.90824777,
+    "holdings": 7
+  },
+  "monthly_returns": {
+    "portfolio": {
+      "2025-01": -0.00675742,
+      "2025-02": 0.0075956,
+      "2025-03": 0.01516012,
+      "2025-04": -0.00470401,
+      "2025-05": 0.00851236,
+      "2025-06": 0.07632577,
+      "2025-07": 0.03129667,
+      "2025-08": -0.0628388,
+      "2025-09": 0.04505814,
+      "2025-10": 0.01595693,
+      "2025-11": 0.04839534,
+      "2025-12": -0.03053559
+    },
+    "benchmark": {
+      "2025-01": -0.00682312,
+      "2025-02": 0.00558597,
+      "2025-03": 0.0038498,
+      "2025-04": 0.02148506,
+      "2025-05": 0.00387292,
+      "2025-06": 0.0265899,
+      "2025-07": 0.01852134,
+      "2025-08": -0.01399098,
+      "2025-09": 0.01741344,
+      "2025-10": 0.01727773,
+      "2025-11": 0.06174083,
+      "2025-12": -0.01937366
+    }
+  }
+}

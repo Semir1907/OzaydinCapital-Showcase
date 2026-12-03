@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="722" viewBox="0 0 1280 722" role="img" aria-label="OzaydinCapital system architecture">
+<title>OzaydinCapital system architecture</title>
+<rect x="0.0" y="0.0" width="1280.0" height="722.0" rx="14" fill="#0a0f15"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa7b4"/></marker></defs>
+<text x="28.0" y="40.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" fill="#e7edf3" text-anchor="start" font-weight="700">OzaydinCapital — system architecture</text>
+<text x="28.0" y="62.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9aa7b4" text-anchor="start" font-weight="400">Evidence-first portfolio data platform: every number is derived from preserved source evidence, and unknown inputs stay unknown.</text>
+<rect x="28.0" y="88.0" width="232.8" height="366.0" rx="12" fill="#10171f" stroke="#213040"/>
+<rect x="28.0" y="88.0" width="232.8" height="4.0" rx="2" fill="#9aa7b4"/>
+<text x="44.0" y="118.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e7edf3" text-anchor="start" font-weight="650">1  Sources</text>
+<text x="44.0" y="136.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#9aa7b4" text-anchor="start" font-weight="400">external, read-only</text>
+<rect x="40.0" y="150.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="52.0" y="171.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Broker REST APIs</text>
+<rect x="40.0" y="192.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="52.0" y="213.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Crypto exchange API</text>
+<rect x="40.0" y="234.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="52.0" y="255.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">PDF / XLSX statements</text>
+<rect x="40.0" y="276.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="52.0" y="297.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Market prices &amp; fund NAVs</text>
+<rect x="40.0" y="318.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="52.0" y="339.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">ECB FX reference rates</text>
+<rect x="40.0" y="360.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="52.0" y="381.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Benchmark &amp; risk-free series</text>
+<rect x="40.0" y="402.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="52.0" y="423.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Reviewed manual evidence</text>
+<rect x="275.8" y="88.0" width="232.8" height="366.0" rx="12" fill="#10171f" stroke="#213040"/>
+<rect x="275.8" y="88.0" width="232.8" height="4.0" rx="2" fill="#5ea8ff"/>
+<text x="291.8" y="118.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e7edf3" text-anchor="start" font-weight="650">2  Acquisition &amp; ingestion</text>
+<text x="291.8" y="136.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#9aa7b4" text-anchor="start" font-weight="400">Python</text>
+<rect x="287.8" y="150.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="299.8" y="171.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Source adapters</text>
+<rect x="287.8" y="192.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="299.8" y="213.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Raw evidence preserved</text>
+<rect x="287.8" y="234.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="299.8" y="255.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">File &amp; run provenance</text>
+<rect x="287.8" y="276.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="299.8" y="297.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Schema validation</text>
+<rect x="287.8" y="318.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="299.8" y="339.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Normalization</text>
+<rect x="287.8" y="360.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="299.8" y="381.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Identity resolution</text>
+<rect x="287.8" y="402.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="299.8" y="423.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Deduplication</text>
+<rect x="523.6" y="88.0" width="232.8" height="366.0" rx="12" fill="#10171f" stroke="#213040"/>
+<rect x="523.6" y="88.0" width="232.8" height="4.0" rx="2" fill="#4fd1c5"/>
+<text x="539.6" y="118.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e7edf3" text-anchor="start" font-weight="650">3  PostgreSQL core</text>
+<text x="539.6" y="136.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#9aa7b4" text-anchor="start" font-weight="400">SQLAlchemy · Alembic</text>
+<rect x="535.6" y="150.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="547.6" y="171.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Canonical ledger</text>
+<rect x="535.6" y="192.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="547.6" y="213.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Observed snapshots</text>
+<rect x="535.6" y="234.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="547.6" y="255.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Securities &amp; listings</text>
+<rect x="535.6" y="276.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="547.6" y="297.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Prices &amp; FX observations</text>
+<rect x="535.6" y="318.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="547.6" y="339.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Benchmark series</text>
+<rect x="535.6" y="360.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="547.6" y="381.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Valuation / perf. runs</text>
+<rect x="535.6" y="402.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="547.6" y="423.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Alembic-versioned schema</text>
+<rect x="771.4" y="88.0" width="232.8" height="366.0" rx="12" fill="#10171f" stroke="#213040"/>
+<rect x="771.4" y="88.0" width="232.8" height="4.0" rx="2" fill="#46c25a"/>
+<text x="787.4" y="118.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e7edf3" text-anchor="start" font-weight="650">4  Derivation engines</text>
+<text x="787.4" y="136.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#9aa7b4" text-anchor="start" font-weight="400">pure, versioned functions</text>
+<rect x="783.4" y="150.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="795.4" y="171.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Cash &amp; quantities</text>
+<rect x="783.4" y="192.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="795.4" y="213.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Valuation (price/FX)</text>
+<rect x="783.4" y="234.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="795.4" y="255.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">FIFO cost basis &amp; P&amp;L</text>
+<rect x="783.4" y="276.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="795.4" y="297.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">TWR · MWR</text>
+<rect x="783.4" y="318.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="795.4" y="339.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Risk &amp; ratios</text>
+<rect x="783.4" y="360.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="795.4" y="381.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Benchmarks &amp; contribution</text>
+<rect x="783.4" y="402.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="795.4" y="423.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Exposure &amp; concentration</text>
+<rect x="1019.2" y="88.0" width="232.8" height="366.0" rx="12" fill="#10171f" stroke="#213040"/>
+<rect x="1019.2" y="88.0" width="232.8" height="4.0" rx="2" fill="#b48cff"/>
+<text x="1035.2" y="118.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e7edf3" text-anchor="start" font-weight="650">5  Serving &amp; presentation</text>
+<text x="1035.2" y="136.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#9aa7b4" text-anchor="start" font-weight="400">FastAPI · Jinja2</text>
+<rect x="1031.2" y="150.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="1043.2" y="171.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Currency-scoped views</text>
+<rect x="1031.2" y="192.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="1043.2" y="213.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Read-only DB role</text>
+<rect x="1031.2" y="234.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="1043.2" y="255.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">FastAPI dashboard</text>
+<rect x="1031.2" y="276.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="1043.2" y="297.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Curated JSON API</text>
+<rect x="1031.2" y="318.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="1043.2" y="339.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Data-quality console</text>
+<rect x="1031.2" y="360.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="1043.2" y="381.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Token-gated manual entry</text>
+<rect x="1031.2" y="402.0" width="208.8" height="34.0" rx="7" fill="#0a0f15" stroke="#1c2836"/>
+<text x="1043.2" y="423.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#e7edf3" text-anchor="start" font-weight="400">Human review of AI drafts</text>
+<line x1="261.8" y1="271.0" x2="274.8" y2="271.0" stroke="#9aa7b4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="509.6" y1="271.0" x2="522.6" y2="271.0" stroke="#9aa7b4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="757.4000000000001" y1="271.0" x2="770.4000000000001" y2="271.0" stroke="#9aa7b4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="1005.2" y1="271.0" x2="1018.2" y2="271.0" stroke="#9aa7b4" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="28.0" y="476.0" width="1224.0" height="118.0" rx="12" fill="#10171f" stroke="#213040"/>
+<rect x="28.0" y="476.0" width="1224.0" height="4.0" rx="2" fill="#dca63d"/>
+<text x="44.0" y="506.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#e7edf3" text-anchor="start" font-weight="650">Automation, quality and delivery controls</text>
+<rect x="44.0" y="526.0" width="186.8" height="26.0" rx="13" fill="#0a0f15" stroke="#3a3220"/>
+<text x="57.0" y="543.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e7edf3" text-anchor="start" font-weight="400">Scheduled refresh cycles</text>
+<rect x="240.8" y="526.0" width="200.2" height="26.0" rx="13" fill="#0a0f15" stroke="#3a3220"/>
+<text x="253.8" y="543.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e7edf3" text-anchor="start" font-weight="400">Isolated retries &amp; cursors</text>
+<rect x="451.0" y="526.0" width="173.4" height="26.0" rx="13" fill="#0a0f15" stroke="#3a3220"/>
+<text x="464.0" y="543.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e7edf3" text-anchor="start" font-weight="400">Blocking quality gates</text>
+<rect x="634.4" y="526.0" width="200.2" height="26.0" rx="13" fill="#0a0f15" stroke="#3a3220"/>
+<text x="647.4" y="543.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e7edf3" text-anchor="start" font-weight="400">Run lineage &amp; fingerprints</text>
+<rect x="844.6" y="526.0" width="240.4" height="26.0" rx="13" fill="#0a0f15" stroke="#3a3220"/>
+<text x="857.6" y="543.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e7edf3" text-anchor="start" font-weight="400">CI: merge gate + PostgreSQL jobs</text>
+<rect x="44.0" y="560.0" width="206.9" height="26.0" rx="13" fill="#0a0f15" stroke="#3a3220"/>
+<text x="57.0" y="577.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e7edf3" text-anchor="start" font-weight="400">Manually authorized deploys</text>
+<rect x="260.9" y="560.0" width="166.7" height="26.0" rx="13" fill="#0a0f15" stroke="#3a3220"/>
+<text x="273.9" y="577.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e7edf3" text-anchor="start" font-weight="400">Backups before writes</text>
+<rect x="28.0" y="616.0" width="295.5" height="70.0" rx="10" fill="#10171f" stroke="#213040"/>
+<text x="42.0" y="642.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#5ea8ff" text-anchor="start" font-weight="650">Unknown ≠ zero</text>
+<text x="42.0" y="664.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" fill="#9aa7b4" text-anchor="start" font-weight="400">missing price, FX or cost stays NULL + reason</text>
+<rect x="337.5" y="616.0" width="295.5" height="70.0" rx="10" fill="#10171f" stroke="#213040"/>
+<text x="351.5" y="642.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#5ea8ff" text-anchor="start" font-weight="650">Observed ≠ calculated</text>
+<text x="351.5" y="664.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" fill="#9aa7b4" text-anchor="start" font-weight="400">broker evidence kept apart from derivations</text>
+<rect x="647.0" y="616.0" width="295.5" height="70.0" rx="10" fill="#10171f" stroke="#213040"/>
+<text x="661.0" y="642.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#5ea8ff" text-anchor="start" font-weight="650">One run, one currency</text>
+<text x="661.0" y="664.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" fill="#9aa7b4" text-anchor="start" font-weight="400">completed runs selected per reporting currency</text>
+<rect x="956.5" y="616.0" width="295.5" height="70.0" rx="10" fill="#10171f" stroke="#213040"/>
+<text x="970.5" y="642.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#5ea8ff" text-anchor="start" font-weight="650">Least privilege</text>
+<text x="970.5" y="664.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" fill="#9aa7b4" text-anchor="start" font-weight="400">read-only dashboard; gated append-only writes</text>
+<text x="1252.0" y="708.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6b7886" text-anchor="end" font-weight="400">Architectural overview only — no infrastructure details, identifiers or data.</text>
+</svg>
